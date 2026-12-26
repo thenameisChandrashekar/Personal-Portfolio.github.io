@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,21 +35,37 @@
     <h1>I build software that spots altered bank statements.</h1>
     <p class="lead">I’m a Java backend engineer at Perfios, where I’ve spent around 3.5 years on fraud detection and document processing. The platform covers more than 3,000 financial institutions in over 30 countries.</p>
     <p class="avail">Serving notice, and available to join from <strong>16 February 2027</strong>.</p>
-    <p class="actions"><a class="btn" href="assets/Chandrashekar_V_Java_Backend_Resume.pdf">Open resume (PDF)</a> <a class="btn line" href="mailto:official.chandrashekar.v@gmail.com">Email me</a></p>
+    <p class="actions"><a class="btn" href="assets/Chandrashekar_V_Java_Backend_Resume.pdf">Open resume (PDF)</a> <a class="btn line" data-mail href="mailto:official.chandrashekar.v@gmail.com">Email me</a></p>
   </div>
 
-  <div class="stmt" id="stmt">
-    <div class="stmt-head">
-      <h2>One line in this statement was altered. Can you find it?</h2>
+  <figure class="pdf">
+    <div class="pdf-bar"><span class="file">statement-nov-2026.pdf</span><span>1 / 1</span><span class="zoom">100%</span></div>
+    <div class="pdf-desk">
+      <div class="sheet">
+        <div class="bank"><strong>Sample Bank</strong><span>Statement of account</span></div>
+        <dl>
+          <div><dt>Account holder</dt><dd>A. Sample</dd></div>
+          <div><dt>Account number</dt><dd>XXXXXX4021</dd></div>
+          <div><dt>Period</dt><dd>01/11/2026 to 15/11/2026</dd></div>
+          <div><dt>Opening balance</dt><dd>42,180.00</dd></div>
+        </dl>
+        <table>
+          <thead><tr><th scope="col">Date</th><th scope="col">Details</th><th scope="col" class="n">Amount</th><th scope="col" class="n">Balance</th></tr></thead>
+          <tbody>
+            <tr><td>01/11/2026</td><td><span class="d">01/11/2026</span>UPI Grocery store</td><td class="n">1,240.00 Dr</td><td class="n">40,940.00</td></tr>
+            <tr><td>03/11/2026</td><td><span class="d">03/11/2026</span>NEFT House rent</td><td class="n">14,500.00 Dr</td><td class="n">26,440.00</td></tr>
+            <tr><td>05/11/2026</td><td><span class="d">05/11/2026</span>NEFT Salary credit</td><td class="n"><mark>88,000.00 Cr</mark></td><td class="n">94,440.00</td></tr>
+            <tr><td>07/11/2026</td><td><span class="d">07/11/2026</span>BILLPAY Electricity</td><td class="n">1,860.00 Dr</td><td class="n">92,580.00</td></tr>
+            <tr><td>10/11/2026</td><td><span class="d">10/11/2026</span>Card bill payment</td><td class="n">11,320.00 Dr</td><td class="n">81,260.00</td></tr>
+            <tr><td>12/11/2026</td><td><span class="d">12/11/2026</span>IMPS Freelance work</td><td class="n">9,500.00 Cr</td><td class="n">90,760.00</td></tr>
+            <tr><td>15/11/2026</td><td><span class="d">15/11/2026</span>SIP Mutual fund</td><td class="n">5,000.00 Dr</td><td class="n">85,760.00</td></tr>
+          </tbody>
+        </table>
+        <p class="fine"><span>Closing balance 85,760.00</span><span>Page 1 of 1</span></p>
+      </div>
     </div>
-    <table>
-      <caption>Sample Bank savings account, November 2026. Opening balance 42,180.</caption>
-      <thead><tr><th scope="col">Date</th><th scope="col">Details</th><th scope="col" class="n">Amount</th><th scope="col" class="n">Balance</th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
-    <p class="verdict" id="verdict" role="status">Select the line you suspect.</p>
-    <p class="stmt-foot"><button type="button" id="reveal">Show me the answer</button><button type="button" id="again" hidden>Reset the statement</button><span>All figures are made up.</span></p>
-  </div>
+    <figcaption><strong><mark>Salary amount altered</mark></strong> 26,440 plus 88,000 should be 1,14,440, but the balance says 94,440. The real salary was 68,000. <span>Example document with made-up figures.</span></figcaption>
+  </figure>
 </section>
 
 <section id="results">
@@ -229,9 +245,16 @@
 <footer id="contact">
   <h2>Hiring for a Java backend role?</h2>
   <p>I can join from 16 February 2027. Email is the quickest way to reach me.</p>
-  <p class="mail"><a href="mailto:official.chandrashekar.v@gmail.com">official.chandrashekar.v@gmail.com</a></p>
+  <p class="mail"><a data-mail href="mailto:official.chandrashekar.v@gmail.com">official.chandrashekar.v@gmail.com</a></p>
   <p class="links"><a href="https://www.linkedin.com/in/chandrashekarv03/">LinkedIn</a><a href="https://github.com/thenameisChandrashekar">GitHub</a><a href="assets/Chandrashekar_V_Java_Backend_Resume.pdf">Resume (PDF)</a></p>
 </footer>
-<script src="assets/site.js"></script>
+<dialog id="mail" aria-labelledby="mailT">
+  <h2 id="mailT">Email Chandrashekar</h2>
+  <p class="addr">official.chandrashekar.v@gmail.com</p>
+  <p class="actions"><a class="btn" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=official.chandrashekar.v@gmail.com">Write in Gmail</a> <button type="button" class="btn line" id="copy">Copy address</button></p>
+  <p class="alt"><a href="mailto:official.chandrashekar.v@gmail.com">Use my email app</a><button type="button" id="shut">Close</button></p>
+  <p role="status" id="copied"></p>
+</dialog>
+<script src="assets/site.js?v=2"></script>
 </body>
 </html>

@@ -28,25 +28,35 @@ nav a{text-decoration:none;color:var(--text);padding:8px 0}nav a:hover{text-deco
 .btn:hover{background:#171b5e}
 .btn.line{background:transparent;color:var(--ink)}.btn.line:hover{background:#fff}
 
-.stmt{background:var(--sheet);padding:clamp(18px,2.4vw,32px);border-top:8px solid var(--ink)}
-.stmt h2{font-size:1.4rem;font-stretch:95%}
-.stmt table{width:100%;border-collapse:collapse;margin-top:16px;font-size:1rem}
-.stmt caption{text-align:left;color:var(--soft);font-size:.95rem;padding-bottom:12px}
-.stmt th{font-weight:600;font-size:.9rem;text-align:left;color:var(--soft);padding:6px 8px;border-bottom:1.5px solid var(--ink)}
-.stmt th.n{text-align:right}
-.stmt td{padding:0 8px;height:44px;border-bottom:1px solid var(--rule);white-space:nowrap}
-.stmt tbody tr{cursor:pointer;background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/0 100%}
-.stmt tbody tr:hover td{background:rgba(38,43,127,.06)}
-.stmt td button{all:unset;cursor:pointer;display:block;padding:10px 0}
-.stmt td button:focus-visible{outline:3px solid var(--red);outline-offset:-1px}
-.stmt tr.ok td{color:var(--soft)}
-.stmt tr.found{background-size:100% 100%;transition:background-size .7s cubic-bezier(.3,.7,.2,1)}
-.stmt tr.found td{font-weight:700}
-.stmt.done tbody tr{cursor:default}
-.verdict{margin:16px 0;min-height:4.8em}
-.stmt-foot{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:.95rem;color:var(--soft)}
-.stmt-foot button{font:inherit;font-weight:600;color:var(--ink);background:none;border:1.5px solid var(--ink);padding:9px 14px;cursor:pointer}
-.stmt-foot button:hover{background:var(--desk)}
+.pdf{margin:0;background:#fff}
+.pdf-bar{display:flex;gap:20px;align-items:center;justify-content:space-between;background:#32364f;color:#fff;padding:11px 18px;font-size:.92rem}
+.pdf-bar .file{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pdf-desk{background:#8b90a8;padding:clamp(12px,2.2vw,28px) clamp(10px,4vw,56px)}
+.sheet{background:#fff;color:#1c1c1c;box-shadow:0 2px 9px rgba(20,22,50,.45);padding:clamp(18px,2.4vw,34px) clamp(12px,2.2vw,32px);font:400 .875rem/1.4 Arial,Helvetica,"Liberation Sans",sans-serif}
+.bank{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;border-bottom:3px solid #0f6b5c;padding-bottom:10px}
+.bank strong{font-size:1.25rem;color:#0f6b5c}
+.sheet dl{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;margin:14px 0 18px}
+.sheet dt{color:#5a5a5a;font-size:.8rem}
+.sheet table{width:100%;border-collapse:collapse}
+.sheet th{background:#e3efec;text-align:left;font-size:.8rem;padding:7px 6px;border:1px solid #b5c9c4}
+.sheet td{padding:7px 6px;border:1px solid #d3dcda}
+.sheet .n{text-align:right;white-space:nowrap}
+.sheet .d{display:none;color:#5a5a5a;font-size:.8rem}
+.fine{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-size:.8rem;color:#5a5a5a}
+mark{color:inherit;background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/100% 100%;padding:.2em .3em}
+.sheet mark{margin:-.2em -.3em;font-weight:700;animation:sweep .8s .5s cubic-bezier(.3,.7,.2,1) backwards}
+@keyframes sweep{from{background-size:0 100%}}
+.pdf figcaption{margin:0;padding:16px clamp(16px,2.2vw,28px) 20px;color:var(--text)}
+.pdf figcaption strong{display:block;margin-bottom:6px}
+.pdf figcaption span{color:var(--soft)}
+dialog{border:0;border-top:8px solid var(--ink);padding:28px;width:min(480px,calc(100vw - 32px));color:var(--text)}
+dialog::backdrop{background:rgba(20,22,60,.6)}
+dialog h2{font-size:1.5rem}.addr{margin-top:14px;font-size:clamp(.92rem,4.1vw,1.1rem);overflow-wrap:anywhere;user-select:all}
+dialog .actions{margin-top:20px}button.btn{font:inherit;font-weight:600;cursor:pointer}
+.btn.line:hover{background:#fff}dialog .btn.line:hover{background:var(--desk)}
+.alt{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+.alt button{font:inherit;color:var(--ink);background:none;border:0;padding:8px;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+#copied{min-height:1.6em}
 [hidden]{display:none!important}
 
 main>section:not(.hero){padding:clamp(56px,8vw,112px) var(--pad) 0}
@@ -102,8 +112,7 @@ footer p{margin-top:14px}
 @media (max-width:900px){.hero,.tyb-top{grid-template-columns:minmax(0,1fr)}.job,.how{grid-template-columns:minmax(0,1fr)}.how h3{grid-row:auto;padding-bottom:16px}.how details{grid-column:1}}
 @media (max-width:600px){
   nav{gap:0 12px;font-size:.97rem}
-  .stmt th:first-child,.stmt td:first-child{display:none}
-  .stmt table{font-size:.97rem}.stmt th,.stmt td{padding-left:4px;padding-right:4px}
+  .sheet th:first-child,.sheet td:first-child{display:none}.sheet .d{display:block}
   .ledger,.ledger tbody,.ledger tr,.ledger th,.ledger td{display:block;width:auto!important}
   .ledger thead{position:absolute;left:-999px}
   .ledger tr{padding:16px 0;border-bottom:1px solid var(--rule)}
@@ -111,5 +120,5 @@ footer p{margin-top:14px}
   .ledger td.n{text-align:left}.ledger .big{padding:6px 0!important}
   .arch .wide{display:none}.arch .narrow{display:block}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stmt tr.found{transition:none}}
-@media print{.stmt,nav,.actions{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sheet mark{animation:none}}
+@media print{.pdf,nav,.actions{display:none}}
