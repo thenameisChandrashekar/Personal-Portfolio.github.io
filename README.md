@@ -9,6 +9,6 @@ To update the resume, replace `assets/Chandrashekar_V_Java_Backend_Resume.pdf` a
 
 Font: Archivo, SIL Open Font License.
 
-3D icons: Fluent Emoji by Microsoft (MIT). Brand icons: Simple Icons (CC0).
+Brand icons: Simple Icons (CC0). The hand in the virtual mouse film: Fluent Emoji by Microsoft (MIT).
 
-The falling skill blocks use Matter.js (MIT).
+Colours are set once, at the top of `assets/site.css`.
