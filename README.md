@@ -9,4 +9,6 @@ To update the resume, replace `assets/Chandrashekar_V_Java_Backend_Resume.pdf` a
 
 Font: Archivo, SIL Open Font License.
 
-3D icons: Fluent Emoji by Microsoft (MIT). Instagram, YouTube and GitHub icons: Simple Icons (CC0).
+3D icons: Fluent Emoji by Microsoft (MIT). Brand icons: Simple Icons (CC0).
+
+The falling skill blocks use Matter.js (MIT).
