@@ -28,7 +28,7 @@ nav a{text-decoration:none;color:var(--text);padding:8px 0}nav a:hover{text-deco
 .btn:hover{background:#171b5e}
 .btn.line{background:transparent;color:var(--ink)}.btn.line:hover{background:#fff}
 
-.pdf{margin:0;background:#fff}
+.pdf{container-type:inline-size;margin:0;background:#fff}
 .pdf-bar{display:flex;gap:20px;align-items:center;justify-content:space-between;background:#32364f;color:#fff;padding:11px 18px;font-size:.92rem}
 .pdf-bar .file{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pdf-desk{background:#8b90a8;padding:clamp(12px,2.2vw,28px) clamp(10px,4vw,56px)}
@@ -109,10 +109,10 @@ footer p{margin-top:14px}
 .mail a{font-size:clamp(1.15rem,3.6vw,2.4rem);font-weight:700;font-stretch:88%;overflow-wrap:anywhere}
 .links{display:flex;flex-wrap:wrap;gap:4px 28px}.links a{padding:8px 0}
 
+@container (max-width:600px){.sheet th:first-child,.sheet td:first-child{display:none}.sheet .d{display:block}}
 @media (max-width:900px){.hero,.tyb-top{grid-template-columns:minmax(0,1fr)}.job,.how{grid-template-columns:minmax(0,1fr)}.how h3{grid-row:auto;padding-bottom:16px}.how details{grid-column:1}}
 @media (max-width:600px){
   nav{gap:0 12px;font-size:.97rem}
-  .sheet th:first-child,.sheet td:first-child{display:none}.sheet .d{display:block}
   .ledger,.ledger tbody,.ledger tr,.ledger th,.ledger td{display:block;width:auto!important}
   .ledger thead{position:absolute;left:-999px}
   .ledger tr{padding:16px 0;border-bottom:1px solid var(--rule)}
