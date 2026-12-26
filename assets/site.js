@@ -63,3 +63,34 @@ again.addEventListener('click', () => {
   reveal.hidden = false;
   reveal.focus({ preventScroll: true });
 });
+
+// Motion: each picture plays when it scrolls into view, and again when hovered.
+if (document.documentElement.classList.contains('motion')) {
+  const count = scene => {
+    const el = scene.querySelector('[data-count]');
+    if (!el) return;
+    const end = +el.dataset.count, t0 = performance.now(), run = el.run = {};
+    (function step(t) {
+      if (el.run !== run) return;
+      const p = Math.min(Math.max((t - t0) / 1600, 0), 1);
+      el.textContent = Math.round(end * (1 - (1 - p) ** 3)) + '%';
+      if (p < 1) requestAnimationFrame(step);
+    })(t0);
+  };
+  const play = scene => { scene.classList.add('play'); count(scene); };
+  const seen = new IntersectionObserver(list => list.forEach(e => {
+    if (e.isIntersecting) { seen.unobserve(e.target); play(e.target); }
+  }), { threshold: 0.35 });
+  document.querySelectorAll('.scene').forEach(scene => {
+    seen.observe(scene);
+    if (!scene.matches('.impact .scene, .pic')) return;
+    let busy = 0;
+    scene.addEventListener('pointerenter', e => {
+      if (e.pointerType !== 'mouse' || !scene.classList.contains('play') || Date.now() - busy < 4000) return;
+      busy = Date.now();
+      scene.classList.remove('play');
+      void scene.getBoundingClientRect();
+      play(scene);
+    });
+  });
+}

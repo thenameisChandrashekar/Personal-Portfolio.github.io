@@ -16,7 +16,8 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/photo.webp" as="image">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=5">
+<script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("motion")</script>
+<link rel="stylesheet" href="assets/site.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -83,88 +84,105 @@
 </section>
 
 <section id="results">
-  <h2>Results at Perfios</h2>
-  <div class="scroll"><table class="ledger">
-    <thead><tr><th scope="col">What improved</th><th scope="col" class="n">Change</th><th scope="col">How</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Operational overhead</th><td class="n big">−80%</td><td>Moved a monolith to Spring Boot microservices, in containers on AWS Fargate.</td></tr>
-      <tr><th scope="row">False positives</th><td class="n big">−50%</td><td>Reworked the validation algorithms, so fewer genuine documents are flagged as fraud.</td></tr>
-      <tr><th scope="row">Infrastructure cost</th><td class="n big">−40%</td><td>Designed one fraud engine that runs either inside another service or on its own.</td></tr>
-    </tbody>
-  </table></div>
+  <h2>Impact at Perfios</h2>
+  <div class="impact">
+    <article class="p1 scene">
+      <svg viewBox="0 0 320 200" role="img" aria-label="Ten gears, eight of them stopped and faded"><g class="gear gone" style="--i:0"><circle cx="44" cy="52" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="44" cy="52" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear gone" style="--i:1"><circle cx="102" cy="52" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="102" cy="52" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear" style="--i:2"><circle cx="160" cy="52" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="160" cy="52" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear gone" style="--i:3"><circle cx="218" cy="52" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="218" cy="52" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear gone" style="--i:4"><circle cx="276" cy="52" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="276" cy="52" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear gone" style="--i:5"><circle cx="44" cy="136" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="44" cy="136" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear gone" style="--i:6"><circle cx="102" cy="136" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="102" cy="136" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear" style="--i:7"><circle cx="160" cy="136" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="160" cy="136" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear gone" style="--i:8"><circle cx="218" cy="136" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="218" cy="136" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g><g class="gear gone" style="--i:9"><circle cx="276" cy="136" r="17" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="6.68 6.67"/><circle cx="276" cy="136" r="13" fill="none" stroke="currentColor" stroke-width="7"/></g></svg>
+      <h3><span class="num" data-count="80">80%</span> less operational overhead</h3>
+      <p>Split one large application into Spring Boot microservices on AWS Fargate.</p>
+    </article>
+    <article class="p2 scene">
+      <svg viewBox="0 0 320 200" role="img" aria-label="Ten genuine documents that were flagged as fraud. Five are now cleared."><g><path d="M22 16h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M30 40h20M30 49h28" stroke="#8d92b5" stroke-width="3"/><g class="flag clear" style="--i:0"><path d="M37 74v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><path class="tick" style="--i:0" pathLength="1" d="M35 65l7 7 13-15" fill="none" stroke="#0b6b5c" stroke-width="5"/></g><g><path d="M80 16h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M88 40h20M88 49h28" stroke="#8d92b5" stroke-width="3"/><path d="M95 74v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><g><path d="M138 16h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M146 40h20M146 49h28" stroke="#8d92b5" stroke-width="3"/><g class="flag clear" style="--i:2"><path d="M153 74v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><path class="tick" style="--i:2" pathLength="1" d="M151 65l7 7 13-15" fill="none" stroke="#0b6b5c" stroke-width="5"/></g><g><path d="M196 16h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M204 40h20M204 49h28" stroke="#8d92b5" stroke-width="3"/><g class="flag clear" style="--i:3"><path d="M211 74v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><path class="tick" style="--i:3" pathLength="1" d="M209 65l7 7 13-15" fill="none" stroke="#0b6b5c" stroke-width="5"/></g><g><path d="M254 16h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M262 40h20M262 49h28" stroke="#8d92b5" stroke-width="3"/><path d="M269 74v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><g><path d="M22 102h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M30 126h20M30 135h28" stroke="#8d92b5" stroke-width="3"/><path d="M37 160v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><g><path d="M80 102h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M88 126h20M88 135h28" stroke="#8d92b5" stroke-width="3"/><g class="flag clear" style="--i:6"><path d="M95 160v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><path class="tick" style="--i:6" pathLength="1" d="M93 151l7 7 13-15" fill="none" stroke="#0b6b5c" stroke-width="5"/></g><g><path d="M138 102h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M146 126h20M146 135h28" stroke="#8d92b5" stroke-width="3"/><path d="M153 160v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><g><path d="M196 102h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M204 126h20M204 135h28" stroke="#8d92b5" stroke-width="3"/><path d="M211 160v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><g><path d="M254 102h30l14 14v50h-44z" fill="#fff" stroke="#1a1d45" stroke-width="2"/><path d="M262 126h20M262 135h28" stroke="#8d92b5" stroke-width="3"/><g class="flag clear" style="--i:9"><path d="M269 160v-17l16 6-16 6" fill="#b3202e" stroke="#b3202e" stroke-width="2.5" stroke-linejoin="round"/></g><path class="tick" style="--i:9" pathLength="1" d="M267 151l7 7 13-15" fill="none" stroke="#0b6b5c" stroke-width="5"/></g></svg>
+      <h3><span class="num" data-count="50">50%</span> fewer false positives</h3>
+      <p>Better validation, so half as many genuine documents are flagged as fraud.</p>
+    </article>
+    <article class="p3 scene">
+      <svg viewBox="0 0 320 200" role="img" aria-label="A stack of ten coins before, and six coins after"><g><path d="M40 164v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="164" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 150v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="150" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 136v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="136" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 122v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="122" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 108v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="108" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 94v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="94" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 80v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="80" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 66v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="66" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 52v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="52" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M40 38v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="84" cy="38" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><ellipse cx="236" cy="80" rx="44" ry="11" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="4 4"/><ellipse cx="236" cy="66" rx="44" ry="11" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="4 4"/><ellipse cx="236" cy="52" rx="44" ry="11" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="4 4"/><ellipse cx="236" cy="38" rx="44" ry="11" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="4 4"/><g><path d="M192 164v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="164" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M192 150v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="150" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M192 136v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="136" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M192 122v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="122" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M192 108v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="108" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g><path d="M192 94v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="94" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g class="coin spent" style="--i:3"><path d="M192 80v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="80" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g class="coin spent" style="--i:2"><path d="M192 66v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="66" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g class="coin spent" style="--i:1"><path d="M192 52v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="52" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g class="coin spent" style="--i:0"><path d="M192 38v9a44 11 0 0 0 88 0v-9" fill="#ffe14d" stroke="#0b4f45" stroke-width="1.6"/><ellipse cx="236" cy="38" rx="44" ry="11" fill="#fff0a0" stroke="#0b4f45" stroke-width="1.6"/></g><g fill="#fff" font-size="15" text-anchor="middle"><text x="84" y="198">Before</text><text x="236" y="198">After</text></g></svg>
+      <h3><span class="num" data-count="40">40%</span> less infrastructure cost</h3>
+      <p>One fraud engine that can run inside another service, not only on its own.</p>
+    </article>
+  </div>
 </section>
 
 <section id="experience">
-  <h2>Experience</h2>
-  <p class="intro">Four roles at Perfios since February 2023, from intern to senior member of the technical team.</p>
-
-  <article class="job">
-    <header><h3>Senior Member Technical Team</h3><p>April 2026 to present</p></header>
+  <div class="company">
     <div>
-      <p>I’m working on moving fraud detection from an older codebase to modern Java, and on how other services use it.</p>
-      <figure class="arch">
-        <svg class="wide" viewBox="0 0 640 210" role="img" aria-labelledby="archT">
-          <title id="archT">One fraud detection codebase is built two ways: as a JAR inside the orchestration service, and as a Spring Boot microservice that other systems call over REST.</title>
-          <g fill="none" stroke="#262b7f" stroke-width="1.5"><path d="M192 105H236V48H268"/><path d="M236 105V162H268"/><path d="M412 48H444"/><path d="M412 162H444"/></g>
-          <g fill="#262b7f"><path d="M268 48l-9-5v10z"/><path d="M268 162l-9-5v10z"/><path d="M444 48l-9-5v10z"/><path d="M444 162l-9-5v10z"/></g>
-          <rect x="1" y="68" width="191" height="74" fill="#262b7f"/>
-          <g fill="#fff" stroke="#262b7f" stroke-width="1.5"><rect x="268" y="16" width="144" height="64"/><rect x="268" y="130" width="144" height="64"/><rect x="444" y="16" width="194" height="64"/><rect x="444" y="130" width="194" height="64"/></g>
-          <g font-size="16" text-anchor="middle"><g fill="#fff"><text x="96" y="101" font-weight="700">Fraud engine</text><text x="96" y="122">one Java 21 codebase</text></g>
-          <g fill="#1a1d45"><text x="340" y="54" font-weight="700">JAR</text><text x="340" y="168" font-weight="700">Microservice</text><text x="541" y="44">Runs inside the</text><text x="541" y="64">nFlow orchestrator</text><text x="541" y="158">Other systems</text><text x="541" y="178">call it over REST</text></g></g>
-        </svg>
-        <svg class="narrow" viewBox="0 0 335 262" aria-hidden="true">
+      <h2>Experience</h2>
+      <img src="assets/perfios-logo.png" width="360" height="93" alt="Perfios">
+      <p>Software for banks, lenders and insurers. Founded in 2008, based in Bengaluru.</p>
+      <p class="tenure">I joined as an intern in 2023. Three promotions later, I’m on the senior technical team.</p>
+    </div>
+    <ol class="climb scene" aria-label="Roles at Perfios, oldest first">
+      <li style="--m:6;--h:30%;--i:0"><a href="#intern"><span class="lab"><b class="long">Intern</b><b class="short">Intern</b><span class="dur">6 months</span></span><span class="block"></span><span class="from">Feb 2023</span></a></li>
+      <li style="--m:9;--h:50%;--i:1"><a href="#associate"><span class="lab"><b class="long">Associate Engineer</b><b class="short">Associate</b><span class="dur">9 months</span></span><span class="block"></span><span class="from">Aug 2023</span></a></li>
+      <li style="--m:23;--h:72%;--i:2"><a href="#sde"><span class="lab"><b class="long">Software Development Engineer</b><b class="short">SDE</b><span class="dur">2 years</span></span><span class="block"></span><span class="from">May 2024</span></a></li>
+      <li style="--m:9;--h:100%;--i:3"><a href="#senior"><span class="lab"><b class="long">Senior Member</b><b class="short">Senior</b><span class="dur">now</span></span><span class="block"></span><span class="from">Apr 2026</span></a></li>
+    </ol>
+  </div>
+  <article class="role" id="senior">
+    <div>
+      <h3>Senior Member Technical Team</h3>
+      <p class="when">April 2026 to now</p>
+      <div class="months scene" aria-hidden="true"><i style="--a:38;--n:9"></i></div>
+      <div class="years" aria-hidden="true"><span style="--a:0">2023</span><span style="--a:11">2024</span><span style="--a:23">2025</span><span style="--a:35">2026</span></div>
+      <ul>
+        <li><strong>Perl to Java 21.</strong> Moved fraud scoring and statement validation to Spring Boot.</li>
+        <li><strong>Old against new.</strong> Built a regression suite that compares both sets of results, plus load tests.</li>
+        <li><strong>Java 8 to 21.</strong> Upgraded the engine and rechecked its fraud results.</li>
+        <li><strong>A threading bug, fixed.</strong> Static fields shared between threads were corrupting fraud reports.</li>
+        <li><strong>Mentoring.</strong> Code reviews for junior engineers, system design with architects.</li>
+      </ul>
+    </div>
+    <div class="pic scene"><svg viewBox="0 0 335 262" role="img" aria-label="One fraud engine codebase built two ways: a JAR that runs inside the nFlow orchestrator, and a microservice other systems call over REST">
           <g fill="none" stroke="#262b7f" stroke-width="1.5"><path d="M167 66V88H80V104M167 88H255V104M80 154V180M255 154V180"/></g>
           <g fill="#262b7f"><path d="M80 110l-5-9h10zM255 110l-5-9h10zM80 186l-5-9h10zM255 186l-5-9h10z"/><rect x="62" y="1" width="211" height="65"/></g>
-          <g fill="#fff" stroke="#262b7f" stroke-width="1.5"><rect x="1" y="110" width="158" height="44"/><rect x="176" y="110" width="158" height="44"/><rect x="1" y="186" width="158" height="64"/><rect x="176" y="186" width="158" height="64"/></g>
+          <g class="pulse" fill="none" stroke="#ffc800" stroke-width="5" stroke-linecap="round"><path pathLength="100" d="M167 66V88H80V104"/><path pathLength="100" d="M167 66V88H255V104"/><path class="late" pathLength="100" d="M80 154V180"/><path class="late" pathLength="100" d="M255 154V180"/></g><g fill="#fff" stroke="#262b7f" stroke-width="1.5"><rect x="1" y="110" width="158" height="44"/><rect x="176" y="110" width="158" height="44"/><rect x="1" y="186" width="158" height="64"/><rect x="176" y="186" width="158" height="64"/></g>
           <g font-size="15" text-anchor="middle"><g fill="#fff"><text x="167" y="29" font-weight="700">Fraud engine</text><text x="167" y="50">one Java 21 codebase</text></g>
           <g fill="#1a1d45"><text x="80" y="137" font-weight="700">JAR</text><text x="255" y="137" font-weight="700">Microservice</text><text x="80" y="214">Runs inside the</text><text x="80" y="234">nFlow orchestrator</text><text x="255" y="214">Other systems</text><text x="255" y="234">call it over REST</text></g></g>
-        </svg>
-        <figcaption>One codebase, built two ways. This design cut infrastructure cost by 40%.</figcaption>
-      </figure>
-      <ul>
-        <li>Moved fraud-scoring and statement-validation logic from Perl to Java 21 and Spring Boot.</li>
-        <li>Built a regression suite that runs the old Perl and the new Java side by side and compares the results, with load tests alongside it.</li>
-        <li>Upgraded the engine from Java 8 to 21, checking that its fraud results stayed the same.</li>
-        <li>Traced corrupted fraud reports to static fields shared between threads, and fixed it.</li>
-        <li>Mentor junior engineers through code reviews, and work with architects on system design.</li>
-      </ul>
-    </div>
+        </svg></div>
   </article>
-
-  <article class="job">
-    <header><h3>Software Development Engineer</h3><p>May 2024 to April 2026</p></header>
+  <article class="role" id="sde">
     <div>
-      <p>I worked on scaling the platform and making its fraud results easier to act on.</p>
+      <h3>Software Development Engineer</h3>
+      <p class="when">May 2024 to April 2026</p>
+      <div class="months scene" aria-hidden="true"><i style="--a:15;--n:23"></i></div>
+      <div class="years" aria-hidden="true"><span style="--a:0">2023</span><span style="--a:11">2024</span><span style="--a:23">2025</span><span style="--a:35">2026</span></div>
       <ul>
-        <li>Moved a monolith to Spring Boot microservices, cutting operational overhead by 80%.</li>
-        <li>Halved false positives by improving the validation algorithms.</li>
-        <li>Built transaction-level tamper highlighting. Clients used to get a single flag for the whole document. Now they see which transactions were changed.</li>
-        <li>Extended the engine from bank statements to salary slips.</li>
-        <li>Rolled out configurable checks in South Asia, Southeast Asia, East Asia and the Middle East.</li>
-        <li>Packaged services with Docker, ran them on AWS Fargate, and automated build, test and release in GitLab CI/CD.</li>
+        <li><strong>80% less overhead.</strong> Split a monolith into Spring Boot microservices.</li>
+        <li><strong>Half the false positives.</strong> Improved the validation algorithms.</li>
+        <li><strong>Tamper highlighting.</strong> Clients see which transactions changed, not one flag for the whole document.</li>
+        <li><strong>Four regions.</strong> Rolled out configurable checks in South, Southeast and East Asia, and the Middle East.</li>
+        <li><strong>Automated releases.</strong> Docker, AWS Fargate and GitLab CI/CD.</li>
       </ul>
     </div>
+    <div class="pic scene"><svg viewBox="0 0 335 262" role="img" aria-label="A scan passes over a statement and highlights the altered amount in yellow"><rect x="62" y="10" width="211" height="242" fill="#fff" stroke="#262b7f" stroke-width="1.5"/><path d="M80 34h70" stroke="#262b7f" stroke-width="9"/><path d="M80 68h78M226 68H255" stroke="#9aa3c4" stroke-width="7"/><path d="M80 95h60M226 95H255" stroke="#9aa3c4" stroke-width="7"/><path d="M80 122h70M226 122H255" stroke="#9aa3c4" stroke-width="7"/><path d="M80 149h64M214 149H255" stroke="#1a1d45" stroke-width="7"/><path d="M80 176h82M226 176H255" stroke="#9aa3c4" stroke-width="7"/><path d="M80 203h56M226 203H255" stroke="#9aa3c4" stroke-width="7"/><path d="M80 230h72M226 230H255" stroke="#9aa3c4" stroke-width="7"/><rect class="hl" x="205" y="138" width="58" height="22" fill="#ffe14d"/><path d="M214 149H255" stroke="#1a1d45" stroke-width="7"/><g class="beam"><rect x="52" y="14" width="231" height="26" fill="#262b7f" opacity=".12"/><path d="M46 40H289" stroke="#262b7f" stroke-width="3"/></g></svg></div>
   </article>
-
-  <article class="job">
-    <header><h3>Associate Software Development Engineer</h3><p>August 2023 to April 2024</p></header>
+  <article class="role" id="associate">
     <div>
+      <h3>Associate Software Development Engineer</h3>
+      <p class="when">August 2023 to April 2024</p>
+      <div class="months scene" aria-hidden="true"><i style="--a:6;--n:9"></i></div>
+      <div class="years" aria-hidden="true"><span style="--a:0">2023</span><span style="--a:11">2024</span><span style="--a:23">2025</span><span style="--a:35">2026</span></div>
       <ul>
-        <li>Built a PDF tamper detection system for financial documents.</li>
-        <li>Raised detection accuracy by 1%, which helped cut false positives by a further 5%.</li>
-        <li>Built transaction extraction for salary slips, including ones that run over several pages.</li>
+        <li><strong>PDF tamper detection.</strong> Built the system for financial documents.</li>
+        <li><strong>1% more accurate.</strong> Helped cut false positives by a further 5%.</li>
+        <li><strong>Salary slips.</strong> Extracted transactions, even across several pages.</li>
       </ul>
     </div>
+    <div class="pic scene"><svg viewBox="0 0 335 262" role="img" aria-label="Rows move out of a multi-page salary slip into one clean table"><g fill="#fff" stroke="#262b7f" stroke-width="1.5"><rect x="38" y="20" width="96" height="128"/><rect x="26" y="50" width="96" height="128"/><rect x="14" y="80" width="96" height="128"/></g><path d="M26 104h62" stroke="#c3cae0" stroke-width="7"/><path d="M26 124h50" stroke="#c3cae0" stroke-width="7"/><path d="M26 144h70" stroke="#c3cae0" stroke-width="7"/><path d="M26 164h44" stroke="#c3cae0" stroke-width="7"/><path d="M26 184h58" stroke="#c3cae0" stroke-width="7"/><path d="M144 131h28m-9-8 9 8-9 8" fill="none" stroke="#262b7f" stroke-width="2.5"/><rect x="186" y="32" width="136" height="198" fill="#fff" stroke="#262b7f" stroke-width="1.5"/><rect x="186" y="32" width="136" height="26" fill="#262b7f"/><path d="M186 86.6h136" stroke="#c3cae0"/><path d="M186 115.2h136" stroke="#c3cae0"/><path d="M186 143.8h136" stroke="#c3cae0"/><path d="M186 172.4h136" stroke="#c3cae0"/><path d="M186 201.0h136" stroke="#c3cae0"/><path d="M264 58V230" stroke="#c3cae0"/><g class="row" style="--i:0"><path d="M196 72.5h52M276 72.5h34" stroke="#262b7f" stroke-width="7"/></g><g class="row" style="--i:1"><path d="M196 101.1h42M276 101.1h34" stroke="#0b6b5c" stroke-width="7"/></g><g class="row" style="--i:2"><path d="M196 129.7h56M276 129.7h34" stroke="#262b7f" stroke-width="7"/></g><g class="row" style="--i:3"><path d="M196 158.3h38M276 158.3h34" stroke="#0b6b5c" stroke-width="7"/></g><g class="row" style="--i:4"><path d="M196 186.9h48M276 186.9h34" stroke="#262b7f" stroke-width="7"/></g><g class="row" style="--i:5"><path d="M196 215.5h54M276 215.5h34" stroke="#0b6b5c" stroke-width="7"/></g></svg></div>
   </article>
-
-  <article class="job">
-    <header><h3>Software Development Engineer Intern</h3><p>February to July 2023</p></header>
+  <article class="role" id="intern">
     <div>
+      <h3>Software Development Engineer Intern</h3>
+      <p class="when">February to July 2023</p>
+      <div class="months scene" aria-hidden="true"><i style="--a:0;--n:6"></i></div>
+      <div class="years" aria-hidden="true"><span style="--a:0">2023</span><span style="--a:11">2024</span><span style="--a:23">2025</span><span style="--a:35">2026</span></div>
       <ul>
-        <li>Built a real-time pipeline that streams MySQL changes through Apache Kafka, using ZooKeeper and Docker.</li>
-        <li>Wrote REST APIs in Core Java and Spring Boot.</li>
+        <li><strong>Live data pipeline.</strong> Streamed MySQL changes through Apache Kafka, with ZooKeeper and Docker.</li>
+        <li><strong>REST APIs.</strong> Written in Core Java and Spring Boot.</li>
       </ul>
     </div>
+    <div class="pic scene"><svg viewBox="0 0 335 262" role="img" aria-label="Changes flow from a MySQL database through Apache Kafka to other services"><g fill="none" stroke="#262b7f" stroke-width="1.5"><path d="M86 131H122M213 131H232V72H250M232 131V190H250"/></g><g class="pulse" fill="none" stroke="#ffc800" stroke-width="5" stroke-linecap="round"><path pathLength="100" d="M86 131H122"/><path class="late" pathLength="100" d="M213 131H232V72H250"/><path class="late" pathLength="100" d="M213 131H232V190H250"/></g><g stroke="#262b7f" stroke-width="1.5"><path d="M8 96v70a39 13 0 0 0 78 0V96" fill="#262b7f"/><ellipse cx="47" cy="96" rx="39" ry="13" fill="#5a61bd"/><rect x="122" y="84" width="91" height="94" fill="#fff"/><rect x="250" y="46" width="80" height="52" fill="#fff"/><rect x="250" y="164" width="80" height="52" fill="#fff"/></g><g class="lanes" stroke="#262b7f" stroke-width="8" stroke-dasharray="9 6"><path d="M130 128H205M130 144H205M130 160H205"/></g><g font-size="15" text-anchor="middle"><text x="47" y="142" fill="#fff" font-weight="700">MySQL</text><g fill="#1a1d45"><text x="167" y="109" font-weight="700">Kafka</text><text x="290" y="77">Service</text><text x="290" y="195">Service</text></g></g></svg></div>
   </article>
 </section>
 
@@ -180,7 +198,7 @@
         <div><dt>Started</dt><dd>November 2026</dd></div>
       </dl>
     </div>
-    <div class="shots">
+    <div class="shots scene">
       <img src="assets/tyb-home.webp" width="590" height="989" alt="Home screen showing 1,059 rupees safe to spend today and the month’s budget at 65%">
       <img src="assets/tyb-add.webp" width="590" height="989" alt="New entry screen adding a 450 rupee food delivery expense" loading="lazy">
       <img src="assets/tyb-budget.webp" width="590" height="989" alt="Budget screen with a month-end forecast" loading="lazy">
@@ -269,6 +287,6 @@
   <p class="alt"><a href="mailto:official.chandrashekar.v@gmail.com">Use my email app</a><button type="button" id="shut">Close</button></p>
   <p role="status" id="copied"></p>
 </dialog>
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
 </body>
 </html>
