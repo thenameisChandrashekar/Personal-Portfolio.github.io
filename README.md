@@ -8,3 +8,5 @@ Plain HTML, CSS and JavaScript with no build step. Edit `index.html` and push to
 To update the resume, replace `assets/Chandrashekar_V_Java_Backend_Resume.pdf` and keep the same file name.
 
 Font: Archivo, SIL Open Font License.
+
+3D icons: Fluent Emoji by Microsoft (MIT). Instagram, YouTube and GitHub icons: Simple Icons (CC0).

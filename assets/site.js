@@ -64,7 +64,7 @@ again.addEventListener('click', () => {
   reveal.focus({ preventScroll: true });
 });
 
-// Motion: each picture plays when it scrolls into view, and again when hovered.
+// Motion: films and pictures play when they scroll into view, and again when pointed at.
 if (document.documentElement.classList.contains('motion')) {
   const count = scene => {
     const el = scene.querySelector('[data-count]');
@@ -72,25 +72,64 @@ if (document.documentElement.classList.contains('motion')) {
     const end = +el.dataset.count, t0 = performance.now(), run = el.run = {};
     (function step(t) {
       if (el.run !== run) return;
-      const p = Math.min(Math.max((t - t0) / 1600, 0), 1);
+      const p = Math.min(Math.max((t - t0) / 1800, 0), 1);
       el.textContent = Math.round(end * (1 - (1 - p) ** 3)) + '%';
       if (p < 1) requestAnimationFrame(step);
     })(t0);
   };
-  const play = scene => { scene.classList.add('play'); count(scene); };
+  const film = scene => scene.querySelector('video');
+  const play = scene => {
+    scene.classList.add('play');
+    count(scene);
+    const v = film(scene);
+    if (v) { v.currentTime = 0; v.play().catch(() => { v.poster = v.dataset.last; }); }
+  };
+  document.querySelectorAll('video.film').forEach(v => { v.dataset.last = v.poster; v.poster = v.dataset.first; });
+
+  const near = new IntersectionObserver(list => list.forEach(e => {
+    if (e.isIntersecting) { near.unobserve(e.target); e.target.preload = 'auto'; }
+  }), { rootMargin: '900px 0px' });
+  document.querySelectorAll('video.film').forEach(v => near.observe(v));
+
   const seen = new IntersectionObserver(list => list.forEach(e => {
-    if (e.isIntersecting) { seen.unobserve(e.target); play(e.target); }
+    const scene = e.target, v = film(scene);
+    if (e.isIntersecting && !scene.classList.contains('play')) play(scene);
+    else if (v && v.loop) e.isIntersecting ? v.play().catch(() => {}) : v.pause();
   }), { threshold: 0.35 });
   document.querySelectorAll('.scene').forEach(scene => {
     seen.observe(scene);
-    if (!scene.matches('.impact .scene, .pic')) return;
-    let busy = 0;
-    scene.addEventListener('pointerenter', e => {
-      if (e.pointerType !== 'mouse' || !scene.classList.contains('play') || Date.now() - busy < 4000) return;
-      busy = Date.now();
+    if (!scene.matches('.impact .scene, .pic, .uses li')) return;
+    let last = 0;
+    const again = () => {
+      const v = film(scene);
+      if (!scene.classList.contains('play') || Date.now() - last < 4000 || (v && v.loop)) return;
+      last = Date.now();
       scene.classList.remove('play');
-      void scene.getBoundingClientRect();
+      void scene.offsetWidth;
       play(scene);
-    });
+    };
+    scene.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') again(); });
+    scene.addEventListener('click', again);
   });
+
+  // The phone changes screen as the page scrolls.
+  const story = document.querySelector('.story'), stage = story.querySelector('.stage');
+  const beats = [...story.querySelectorAll('.beat')], dots = [...story.querySelectorAll('.dots i')];
+  let now = -1, waiting = false;
+  const move = () => {
+    waiting = false;
+    const box = story.getBoundingClientRect(), run = box.height - innerHeight;
+    if (box.bottom < -200 || box.top > innerHeight + 200) return;
+    const at = Math.min(Math.max(-box.top / run, 0), 0.9999) * beats.length, i = Math.floor(at);
+    beats[i].style.setProperty('--p', (at - i).toFixed(3));
+    if (i === now) return;
+    now = i;
+    beats.forEach((b, k) => { b.classList.toggle('on', k === i); b.classList.toggle('past', k < i); });
+    dots.forEach((d, k) => d.classList.toggle('on', k === i));
+    stage.style.backgroundColor = beats[i].style.getPropertyValue('--bg');
+    stage.style.color = beats[i].style.getPropertyValue('--fg');
+  };
+  addEventListener('scroll', () => { if (!waiting) { waiting = true; requestAnimationFrame(move); } }, { passive: true });
+  addEventListener('resize', move);
+  move();
 }
